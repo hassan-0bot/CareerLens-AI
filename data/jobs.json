@@ -1,0 +1,2498 @@
+[
+  {
+    "id": "CL-001",
+    "title": "Structural Simulation Intern",
+    "company": "Northline Instruments",
+    "track": "Structures",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 25000,
+    "experience": 0,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [
+      "CAD"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-002",
+    "title": "Thermal Flow Intern",
+    "company": "Northline Instruments",
+    "track": "Fluids",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 32000,
+    "experience": 0,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python"
+    ],
+    "preferred": [
+      "Numerical methods"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-003",
+    "title": "Business Analytics Intern",
+    "company": "Northline Instruments",
+    "track": "Analytics",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 39000,
+    "experience": 0,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas"
+    ],
+    "preferred": [
+      "Statistics"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-004",
+    "title": "Operations Research Intern",
+    "company": "Northline Instruments",
+    "track": "Decision science",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 46000,
+    "experience": 0,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python"
+    ],
+    "preferred": [
+      "SQL"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-005",
+    "title": "Backend Systems Intern",
+    "company": "Northline Instruments",
+    "track": "Software",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 53000,
+    "experience": 0,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-006",
+    "title": "Predictive Maintenance Intern",
+    "company": "Northline Instruments",
+    "track": "Intelligence",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 60000,
+    "experience": 0,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-007",
+    "title": "Robotics Control Intern",
+    "company": "Northline Instruments",
+    "track": "Dynamics",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 67000,
+    "experience": null,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-008",
+    "title": "Mechanical Design Intern",
+    "company": "Northline Instruments",
+    "track": "Design",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 23000,
+    "experience": 0,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics"
+    ],
+    "preferred": [
+      "FEA"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-009",
+    "title": "Scientific Computing Intern",
+    "company": "Northline Instruments",
+    "track": "Scientific computing",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": null,
+    "experience": 0,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python"
+    ],
+    "preferred": [
+      "Mathematics"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-010",
+    "title": "Engineering Analysis Intern",
+    "company": "Northline Instruments",
+    "track": "Structures",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 37000,
+    "experience": 0,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-011",
+    "title": "Data Engineering Intern",
+    "company": "Northline Instruments",
+    "track": "Software",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 44000,
+    "experience": 0,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-012",
+    "title": "Statistical Modelling Intern",
+    "company": "Northline Instruments",
+    "track": "Analytics",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 51000,
+    "experience": 0,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Pandas"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-013",
+    "title": "Structural Simulation Intern",
+    "company": "Vela Works",
+    "track": "Structures",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 58000,
+    "experience": 0,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [
+      "CAD"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-014",
+    "title": "Thermal Flow Intern",
+    "company": "Vela Works",
+    "track": "Fluids",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 65000,
+    "experience": null,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python"
+    ],
+    "preferred": [
+      "Numerical methods"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-015",
+    "title": "Business Analytics Intern",
+    "company": "Vela Works",
+    "track": "Analytics",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 21000,
+    "experience": 0,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas"
+    ],
+    "preferred": [
+      "Statistics"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-016",
+    "title": "Operations Research Intern",
+    "company": "Vela Works",
+    "track": "Decision science",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 28000,
+    "experience": 0,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python"
+    ],
+    "preferred": [
+      "SQL"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-017",
+    "title": "Backend Systems Intern",
+    "company": "Vela Works",
+    "track": "Software",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 35000,
+    "experience": 0,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-018",
+    "title": "Predictive Maintenance Intern",
+    "company": "Vela Works",
+    "track": "Intelligence",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": null,
+    "experience": 0,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-019",
+    "title": "Robotics Control Intern",
+    "company": "Vela Works",
+    "track": "Dynamics",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 49000,
+    "experience": 0,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 3,
+    "expires": "2026-11-30"
+  },
+  {
+    "id": "CL-020",
+    "title": "Mechanical Design Intern",
+    "company": "Vela Works",
+    "track": "Design",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 56000,
+    "experience": 0,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics"
+    ],
+    "preferred": [
+      "FEA"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-021",
+    "title": "Scientific Computing Intern",
+    "company": "Vela Works",
+    "track": "Scientific computing",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 63000,
+    "experience": null,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python"
+    ],
+    "preferred": [
+      "Mathematics"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-022",
+    "title": "Engineering Analysis Intern",
+    "company": "Vela Works",
+    "track": "Structures",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 19000,
+    "experience": 0,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-023",
+    "title": "Data Engineering Intern",
+    "company": "Vela Works",
+    "track": "Software",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 26000,
+    "experience": 0,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-024",
+    "title": "Statistical Modelling Intern",
+    "company": "Vela Works",
+    "track": "Analytics",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 33000,
+    "experience": 0,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Pandas"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-025",
+    "title": "Structural Simulation Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Structures",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Full-time",
+    "salary": 40000,
+    "experience": 1,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [
+      "CAD"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-026",
+    "title": "Thermal Flow Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Fluids",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Full-time",
+    "salary": 47000,
+    "experience": 1,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python"
+    ],
+    "preferred": [
+      "Numerical methods"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-027",
+    "title": "Business Analytics Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Analytics",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Full-time",
+    "salary": null,
+    "experience": 1,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas"
+    ],
+    "preferred": [
+      "Statistics"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-028",
+    "title": "Operations Research Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Decision science",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Full-time",
+    "salary": 61000,
+    "experience": null,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python"
+    ],
+    "preferred": [
+      "SQL"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-029",
+    "title": "Backend Systems Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Software",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Full-time",
+    "salary": 68000,
+    "experience": 1,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-030",
+    "title": "Predictive Maintenance Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Intelligence",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Full-time",
+    "salary": 24000,
+    "experience": 1,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-031",
+    "title": "Robotics Control Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Dynamics",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Full-time",
+    "salary": 31000,
+    "experience": 1,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-032",
+    "title": "Mechanical Design Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Design",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Full-time",
+    "salary": 38000,
+    "experience": 1,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics"
+    ],
+    "preferred": [
+      "FEA"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-033",
+    "title": "Scientific Computing Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Scientific computing",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Full-time",
+    "salary": 45000,
+    "experience": 1,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python"
+    ],
+    "preferred": [
+      "Mathematics"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-034",
+    "title": "Engineering Analysis Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Structures",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Full-time",
+    "salary": 52000,
+    "experience": 1,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-035",
+    "title": "Data Engineering Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Software",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Full-time",
+    "salary": 59000,
+    "experience": null,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-036",
+    "title": "Statistical Modelling Associate",
+    "company": "Kestrel Dynamics",
+    "track": "Analytics",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Full-time",
+    "salary": null,
+    "experience": 1,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Pandas"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-037",
+    "title": "Structural Simulation Intern",
+    "company": "Arcwell Labs",
+    "track": "Structures",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 22000,
+    "experience": 0,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA",
+      "CAD"
+    ],
+    "preferred": [],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-038",
+    "title": "Thermal Flow Intern",
+    "company": "Arcwell Labs",
+    "track": "Fluids",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 29000,
+    "experience": 0,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python",
+      "Numerical methods"
+    ],
+    "preferred": [],
+    "desirability": 5,
+    "expires": "2026-11-30"
+  },
+  {
+    "id": "CL-039",
+    "title": "Business Analytics Intern",
+    "company": "Arcwell Labs",
+    "track": "Analytics",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 36000,
+    "experience": 0,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas",
+      "Statistics"
+    ],
+    "preferred": [],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-040",
+    "title": "Operations Research Intern",
+    "company": "Arcwell Labs",
+    "track": "Decision science",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 43000,
+    "experience": 0,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python",
+      "SQL"
+    ],
+    "preferred": [],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-041",
+    "title": "Backend Systems Intern",
+    "company": "Arcwell Labs",
+    "track": "Software",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 50000,
+    "experience": 0,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python",
+      "Docker"
+    ],
+    "preferred": [],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-042",
+    "title": "Predictive Maintenance Intern",
+    "company": "Arcwell Labs",
+    "track": "Intelligence",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 57000,
+    "experience": null,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas",
+      "Docker"
+    ],
+    "preferred": [],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-043",
+    "title": "Robotics Control Intern",
+    "company": "Arcwell Labs",
+    "track": "Dynamics",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 64000,
+    "experience": 0,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics",
+      "Python"
+    ],
+    "preferred": [],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-044",
+    "title": "Mechanical Design Intern",
+    "company": "Arcwell Labs",
+    "track": "Design",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 20000,
+    "experience": 0,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-045",
+    "title": "Scientific Computing Intern",
+    "company": "Arcwell Labs",
+    "track": "Scientific computing",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": null,
+    "experience": 0,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python",
+      "Mathematics"
+    ],
+    "preferred": [],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-046",
+    "title": "Engineering Analysis Intern",
+    "company": "Arcwell Labs",
+    "track": "Structures",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 34000,
+    "experience": 0,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics",
+      "Python"
+    ],
+    "preferred": [],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-047",
+    "title": "Data Engineering Intern",
+    "company": "Arcwell Labs",
+    "track": "Software",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 41000,
+    "experience": 0,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL",
+      "Docker"
+    ],
+    "preferred": [],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-048",
+    "title": "Statistical Modelling Intern",
+    "company": "Arcwell Labs",
+    "track": "Analytics",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 48000,
+    "experience": 0,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics",
+      "Pandas"
+    ],
+    "preferred": [],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-049",
+    "title": "Structural Simulation Intern",
+    "company": "Indus Motion",
+    "track": "Structures",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 55000,
+    "experience": null,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [
+      "CAD"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-050",
+    "title": "Thermal Flow Intern",
+    "company": "Indus Motion",
+    "track": "Fluids",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 62000,
+    "experience": 0,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python"
+    ],
+    "preferred": [
+      "Numerical methods"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-051",
+    "title": "Business Analytics Intern",
+    "company": "Indus Motion",
+    "track": "Analytics",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 18000,
+    "experience": 0,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas"
+    ],
+    "preferred": [
+      "Statistics"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-052",
+    "title": "Operations Research Intern",
+    "company": "Indus Motion",
+    "track": "Decision science",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 25000,
+    "experience": 0,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python"
+    ],
+    "preferred": [
+      "SQL"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-053",
+    "title": "Backend Systems Intern",
+    "company": "Indus Motion",
+    "track": "Software",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 32000,
+    "experience": 0,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-054",
+    "title": "Predictive Maintenance Intern",
+    "company": "Indus Motion",
+    "track": "Intelligence",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": null,
+    "experience": 0,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-055",
+    "title": "Robotics Control Intern",
+    "company": "Indus Motion",
+    "track": "Dynamics",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 46000,
+    "experience": 0,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-056",
+    "title": "Mechanical Design Intern",
+    "company": "Indus Motion",
+    "track": "Design",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 53000,
+    "experience": null,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics"
+    ],
+    "preferred": [
+      "FEA"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-057",
+    "title": "Scientific Computing Intern",
+    "company": "Indus Motion",
+    "track": "Scientific computing",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 60000,
+    "experience": 0,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python"
+    ],
+    "preferred": [
+      "Mathematics"
+    ],
+    "desirability": 3,
+    "expires": "2026-11-30"
+  },
+  {
+    "id": "CL-058",
+    "title": "Engineering Analysis Intern",
+    "company": "Indus Motion",
+    "track": "Structures",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 67000,
+    "experience": 0,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-059",
+    "title": "Data Engineering Intern",
+    "company": "Indus Motion",
+    "track": "Software",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 23000,
+    "experience": 0,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-060",
+    "title": "Statistical Modelling Intern",
+    "company": "Indus Motion",
+    "track": "Analytics",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 30000,
+    "experience": 0,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Pandas"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-061",
+    "title": "Structural Simulation Intern",
+    "company": "Tern Systems",
+    "track": "Structures",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 37000,
+    "experience": 0,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [
+      "CAD"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-062",
+    "title": "Thermal Flow Intern",
+    "company": "Tern Systems",
+    "track": "Fluids",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 44000,
+    "experience": 0,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python"
+    ],
+    "preferred": [
+      "Numerical methods"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-063",
+    "title": "Business Analytics Intern",
+    "company": "Tern Systems",
+    "track": "Analytics",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": null,
+    "experience": null,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas"
+    ],
+    "preferred": [
+      "Statistics"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-064",
+    "title": "Operations Research Intern",
+    "company": "Tern Systems",
+    "track": "Decision science",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 58000,
+    "experience": 0,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python"
+    ],
+    "preferred": [
+      "SQL"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-065",
+    "title": "Backend Systems Intern",
+    "company": "Tern Systems",
+    "track": "Software",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 65000,
+    "experience": 0,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-066",
+    "title": "Predictive Maintenance Intern",
+    "company": "Tern Systems",
+    "track": "Intelligence",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 21000,
+    "experience": 0,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-067",
+    "title": "Robotics Control Intern",
+    "company": "Tern Systems",
+    "track": "Dynamics",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 28000,
+    "experience": 0,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-068",
+    "title": "Mechanical Design Intern",
+    "company": "Tern Systems",
+    "track": "Design",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 35000,
+    "experience": 0,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics"
+    ],
+    "preferred": [
+      "FEA"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-069",
+    "title": "Scientific Computing Intern",
+    "company": "Tern Systems",
+    "track": "Scientific computing",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 42000,
+    "experience": 0,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python"
+    ],
+    "preferred": [
+      "Mathematics"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-070",
+    "title": "Engineering Analysis Intern",
+    "company": "Tern Systems",
+    "track": "Structures",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 49000,
+    "experience": null,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-071",
+    "title": "Data Engineering Intern",
+    "company": "Tern Systems",
+    "track": "Software",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 56000,
+    "experience": 0,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-072",
+    "title": "Statistical Modelling Intern",
+    "company": "Tern Systems",
+    "track": "Analytics",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": null,
+    "experience": 0,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Pandas"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-073",
+    "title": "Structural Simulation Associate",
+    "company": "Pioneer Metric",
+    "track": "Structures",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Full-time",
+    "salary": 19000,
+    "experience": 1,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [
+      "CAD"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-074",
+    "title": "Thermal Flow Associate",
+    "company": "Pioneer Metric",
+    "track": "Fluids",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Full-time",
+    "salary": 26000,
+    "experience": 1,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python"
+    ],
+    "preferred": [
+      "Numerical methods"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-075",
+    "title": "Business Analytics Associate",
+    "company": "Pioneer Metric",
+    "track": "Analytics",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Full-time",
+    "salary": 33000,
+    "experience": 1,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas"
+    ],
+    "preferred": [
+      "Statistics"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-076",
+    "title": "Operations Research Associate",
+    "company": "Pioneer Metric",
+    "track": "Decision science",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Full-time",
+    "salary": 40000,
+    "experience": 1,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python"
+    ],
+    "preferred": [
+      "SQL"
+    ],
+    "desirability": 5,
+    "expires": "2026-11-30"
+  },
+  {
+    "id": "CL-077",
+    "title": "Backend Systems Associate",
+    "company": "Pioneer Metric",
+    "track": "Software",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Full-time",
+    "salary": 47000,
+    "experience": null,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-078",
+    "title": "Predictive Maintenance Associate",
+    "company": "Pioneer Metric",
+    "track": "Intelligence",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Full-time",
+    "salary": 54000,
+    "experience": 1,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-079",
+    "title": "Robotics Control Associate",
+    "company": "Pioneer Metric",
+    "track": "Dynamics",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Full-time",
+    "salary": 61000,
+    "experience": 1,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-080",
+    "title": "Mechanical Design Associate",
+    "company": "Pioneer Metric",
+    "track": "Design",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Full-time",
+    "salary": 68000,
+    "experience": 1,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics"
+    ],
+    "preferred": [
+      "FEA"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-081",
+    "title": "Scientific Computing Associate",
+    "company": "Pioneer Metric",
+    "track": "Scientific computing",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Full-time",
+    "salary": null,
+    "experience": 1,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python"
+    ],
+    "preferred": [
+      "Mathematics"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-082",
+    "title": "Engineering Analysis Associate",
+    "company": "Pioneer Metric",
+    "track": "Structures",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Full-time",
+    "salary": 31000,
+    "experience": 1,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-083",
+    "title": "Data Engineering Associate",
+    "company": "Pioneer Metric",
+    "track": "Software",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Full-time",
+    "salary": 38000,
+    "experience": 1,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-084",
+    "title": "Statistical Modelling Associate",
+    "company": "Pioneer Metric",
+    "track": "Analytics",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Full-time",
+    "salary": 45000,
+    "experience": null,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Pandas"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-085",
+    "title": "Structural Simulation Intern",
+    "company": "Copperfield Design",
+    "track": "Structures",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 52000,
+    "experience": 0,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA",
+      "CAD"
+    ],
+    "preferred": [],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-086",
+    "title": "Thermal Flow Intern",
+    "company": "Copperfield Design",
+    "track": "Fluids",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 59000,
+    "experience": 0,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python",
+      "Numerical methods"
+    ],
+    "preferred": [],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-087",
+    "title": "Business Analytics Intern",
+    "company": "Copperfield Design",
+    "track": "Analytics",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 66000,
+    "experience": 0,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas",
+      "Statistics"
+    ],
+    "preferred": [],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-088",
+    "title": "Operations Research Intern",
+    "company": "Copperfield Design",
+    "track": "Decision science",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 22000,
+    "experience": 0,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python",
+      "SQL"
+    ],
+    "preferred": [],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-089",
+    "title": "Backend Systems Intern",
+    "company": "Copperfield Design",
+    "track": "Software",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 29000,
+    "experience": 0,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python",
+      "Docker"
+    ],
+    "preferred": [],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-090",
+    "title": "Predictive Maintenance Intern",
+    "company": "Copperfield Design",
+    "track": "Intelligence",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": null,
+    "experience": 0,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas",
+      "Docker"
+    ],
+    "preferred": [],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-091",
+    "title": "Robotics Control Intern",
+    "company": "Copperfield Design",
+    "track": "Dynamics",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 43000,
+    "experience": null,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics",
+      "Python"
+    ],
+    "preferred": [],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-092",
+    "title": "Mechanical Design Intern",
+    "company": "Copperfield Design",
+    "track": "Design",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 50000,
+    "experience": 0,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-093",
+    "title": "Scientific Computing Intern",
+    "company": "Copperfield Design",
+    "track": "Scientific computing",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 57000,
+    "experience": 0,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python",
+      "Mathematics"
+    ],
+    "preferred": [],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-094",
+    "title": "Engineering Analysis Intern",
+    "company": "Copperfield Design",
+    "track": "Structures",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 64000,
+    "experience": 0,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics",
+      "Python"
+    ],
+    "preferred": [],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-095",
+    "title": "Data Engineering Intern",
+    "company": "Copperfield Design",
+    "track": "Software",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 20000,
+    "experience": 0,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL",
+      "Docker"
+    ],
+    "preferred": [],
+    "desirability": 3,
+    "expires": "2026-11-30"
+  },
+  {
+    "id": "CL-096",
+    "title": "Statistical Modelling Intern",
+    "company": "Copperfield Design",
+    "track": "Analytics",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 27000,
+    "experience": 0,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics",
+      "Pandas"
+    ],
+    "preferred": [],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-097",
+    "title": "Structural Simulation Intern",
+    "company": "Morrow Machines",
+    "track": "Structures",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 34000,
+    "experience": 0,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [
+      "CAD"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-098",
+    "title": "Thermal Flow Intern",
+    "company": "Morrow Machines",
+    "track": "Fluids",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 41000,
+    "experience": null,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python"
+    ],
+    "preferred": [
+      "Numerical methods"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-099",
+    "title": "Business Analytics Intern",
+    "company": "Morrow Machines",
+    "track": "Analytics",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": null,
+    "experience": 0,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas"
+    ],
+    "preferred": [
+      "Statistics"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-100",
+    "title": "Operations Research Intern",
+    "company": "Morrow Machines",
+    "track": "Decision science",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 55000,
+    "experience": 0,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python"
+    ],
+    "preferred": [
+      "SQL"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-101",
+    "title": "Backend Systems Intern",
+    "company": "Morrow Machines",
+    "track": "Software",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 62000,
+    "experience": 0,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-102",
+    "title": "Predictive Maintenance Intern",
+    "company": "Morrow Machines",
+    "track": "Intelligence",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 18000,
+    "experience": 0,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-103",
+    "title": "Robotics Control Intern",
+    "company": "Morrow Machines",
+    "track": "Dynamics",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 25000,
+    "experience": 0,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-104",
+    "title": "Mechanical Design Intern",
+    "company": "Morrow Machines",
+    "track": "Design",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 32000,
+    "experience": 0,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics"
+    ],
+    "preferred": [
+      "FEA"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-105",
+    "title": "Scientific Computing Intern",
+    "company": "Morrow Machines",
+    "track": "Scientific computing",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 39000,
+    "experience": null,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python"
+    ],
+    "preferred": [
+      "Mathematics"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-106",
+    "title": "Engineering Analysis Intern",
+    "company": "Morrow Machines",
+    "track": "Structures",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 46000,
+    "experience": 0,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-107",
+    "title": "Data Engineering Intern",
+    "company": "Morrow Machines",
+    "track": "Software",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 53000,
+    "experience": 0,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-108",
+    "title": "Statistical Modelling Intern",
+    "company": "Morrow Machines",
+    "track": "Analytics",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": null,
+    "experience": 0,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Pandas"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-109",
+    "title": "Structural Simulation Intern",
+    "company": "Eastbank Research",
+    "track": "Structures",
+    "location": "Pune",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 67000,
+    "experience": 0,
+    "description": "Evaluate stress and deformation under cyclic loading.",
+    "mandatory": [
+      "Mechanics",
+      "FEA"
+    ],
+    "preferred": [
+      "CAD"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-110",
+    "title": "Thermal Flow Intern",
+    "company": "Eastbank Research",
+    "track": "Fluids",
+    "location": "Gurugram",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 23000,
+    "experience": 0,
+    "description": "Investigate cooling channels and pressure loss.",
+    "mandatory": [
+      "CFD",
+      "Python"
+    ],
+    "preferred": [
+      "Numerical methods"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-111",
+    "title": "Business Analytics Intern",
+    "company": "Eastbank Research",
+    "track": "Analytics",
+    "location": "Chennai",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 30000,
+    "experience": 0,
+    "description": "Build reporting tables and investigate changes in demand.",
+    "mandatory": [
+      "SQL",
+      "Pandas"
+    ],
+    "preferred": [
+      "Statistics"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-112",
+    "title": "Operations Research Intern",
+    "company": "Eastbank Research",
+    "track": "Decision science",
+    "location": "Bengaluru",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 37000,
+    "experience": null,
+    "description": "Allocate scarce resources across production schedules.",
+    "mandatory": [
+      "Optimisation",
+      "Python"
+    ],
+    "preferred": [
+      "SQL"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-113",
+    "title": "Backend Systems Intern",
+    "company": "Eastbank Research",
+    "track": "Software",
+    "location": "Pune",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 44000,
+    "experience": 0,
+    "description": "Build web services to serve engineering data.",
+    "mandatory": [
+      "FastAPI",
+      "Python"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-114",
+    "title": "Predictive Maintenance Intern",
+    "company": "Eastbank Research",
+    "track": "Intelligence",
+    "location": "Gurugram",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 51000,
+    "experience": 0,
+    "description": "Predict equipment faults using sensor measurements.",
+    "mandatory": [
+      "Machine learning",
+      "Pandas"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 5,
+    "expires": "2026-11-30"
+  },
+  {
+    "id": "CL-115",
+    "title": "Robotics Control Intern",
+    "company": "Eastbank Research",
+    "track": "Dynamics",
+    "location": "Chennai",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 58000,
+    "experience": 0,
+    "description": "Tune feedback loops for precision motion.",
+    "mandatory": [
+      "Control systems",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-116",
+    "title": "Mechanical Design Intern",
+    "company": "Eastbank Research",
+    "track": "Design",
+    "location": "Bengaluru",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 65000,
+    "experience": 0,
+    "description": "Prototype mechanisms and prepare manufacturing drawings.",
+    "mandatory": [
+      "CAD",
+      "Mechanics"
+    ],
+    "preferred": [
+      "FEA"
+    ],
+    "desirability": 2,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-117",
+    "title": "Scientific Computing Intern",
+    "company": "Eastbank Research",
+    "track": "Scientific computing",
+    "location": "Pune",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": null,
+    "experience": 0,
+    "description": "Implement differential equation solvers and validate convergence.",
+    "mandatory": [
+      "Numerical methods",
+      "Python"
+    ],
+    "preferred": [
+      "Mathematics"
+    ],
+    "desirability": 3,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-118",
+    "title": "Engineering Analysis Intern",
+    "company": "Eastbank Research",
+    "track": "Structures",
+    "location": "Gurugram",
+    "mode": "Remote",
+    "kind": "Internship",
+    "salary": 28000,
+    "experience": 0,
+    "description": "Estimate structural loads using equilibrium and energy methods.",
+    "mandatory": [
+      "Mathematics",
+      "Mechanics"
+    ],
+    "preferred": [
+      "Python"
+    ],
+    "desirability": 4,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-119",
+    "title": "Data Engineering Intern",
+    "company": "Eastbank Research",
+    "track": "Software",
+    "location": "Chennai",
+    "mode": "On-site",
+    "kind": "Internship",
+    "salary": 35000,
+    "experience": null,
+    "description": "Design database pipelines for factory telemetry.",
+    "mandatory": [
+      "Python",
+      "SQL"
+    ],
+    "preferred": [
+      "Docker"
+    ],
+    "desirability": 5,
+    "expires": "2027-06-30"
+  },
+  {
+    "id": "CL-120",
+    "title": "Statistical Modelling Intern",
+    "company": "Eastbank Research",
+    "track": "Analytics",
+    "location": "Bengaluru",
+    "mode": "Hybrid",
+    "kind": "Internship",
+    "salary": 42000,
+    "experience": 0,
+    "description": "Estimate uncertainty in production quality measurements.",
+    "mandatory": [
+      "Statistics",
+      "Mathematics"
+    ],
+    "preferred": [
+      "Pandas"
+    ],
+    "desirability": 1,
+    "expires": "2027-06-30"
+  }
+]

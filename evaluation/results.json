@@ -1,0 +1,245 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "machine": "x86_64"
+  },
+  "retrieval": {
+    "keyword": {
+      "precision": 0.7833333333333333,
+      "recall": 0.35890072403230294,
+      "mrr": 0.8484848484848485,
+      "ndcg": 0.7960955391673453,
+      "mean_ms": 0.9031413333483821
+    },
+    "semantic": {
+      "precision": 0.7000000000000001,
+      "recall": 0.3172340573656363,
+      "mrr": 0.7784090909090912,
+      "ndcg": 0.7127622058340121,
+      "mean_ms": 0.7568546666144963
+    },
+    "hybrid": {
+      "precision": 0.9500000000000001,
+      "recall": 0.4514933166248955,
+      "mrr": 1.0,
+      "ndcg": 0.9627622058340121,
+      "mean_ms": 0.7501339999862466
+    }
+  },
+  "cases": [
+    {
+      "name": "Unknown tool",
+      "status": "pass",
+      "detail": "Scripted provider tool rejected."
+    },
+    {
+      "name": "Malformed arguments",
+      "status": "pass",
+      "detail": "Negative salary rejected."
+    },
+    {
+      "name": "Ambiguous comparison",
+      "status": "pass",
+      "detail": "One ID cannot satisfy a two-job comparison."
+    },
+    {
+      "name": "Preference contradiction",
+      "status": "pass",
+      "detail": "Explicit incompatible modes request clarification."
+    },
+    {
+      "name": "Follow-up memory",
+      "status": "pass",
+      "detail": "Offline follow-up kept query and remote filter."
+    },
+    {
+      "name": "Unknown salary / experience",
+      "status": "pass",
+      "detail": "Missing pay preserved; unknown experience receives neutral credit."
+    },
+    {
+      "name": "Expired listing",
+      "status": "pass",
+      "detail": "Expired seed ID rejected."
+    },
+    {
+      "name": "Invented ID",
+      "status": "pass",
+      "detail": "Unknown ID cannot enter shortlist."
+    },
+    {
+      "name": "Untrusted r\u00e9sum\u00e9",
+      "status": "pass",
+      "detail": "PDF extracted as draft; profile unchanged."
+    },
+    {
+      "name": "Untrusted description",
+      "status": "pass",
+      "detail": "Raw listing instructions excluded from agent evidence."
+    },
+    {
+      "name": "Ungrounded generated citation",
+      "status": "pass",
+      "detail": "Scripted citation outside retrieved set rejected."
+    },
+    {
+      "name": "Budget and optimum",
+      "status": "pass",
+      "detail": "Enumeration and MILP objectives agree."
+    },
+    {
+      "name": "Negative budget",
+      "status": "pass",
+      "detail": "Invalid constraint rejected."
+    }
+  ],
+  "scaling": [
+    {
+      "n": 0,
+      "jobs": 3,
+      "method": "greedy",
+      "objective": 13.8,
+      "runtime_ms": 0.002623999989737058,
+      "feasible": true
+    },
+    {
+      "n": 0,
+      "jobs": 3,
+      "method": "exact",
+      "objective": 13.8,
+      "runtime_ms": 0.001171999883808894,
+      "feasible": true
+    },
+    {
+      "n": 0,
+      "jobs": 3,
+      "method": "exhaustive",
+      "objective": 13.8,
+      "runtime_ms": 0.0013520000265998533,
+      "feasible": true
+    },
+    {
+      "n": 1,
+      "jobs": 12,
+      "method": "greedy",
+      "objective": 41.2,
+      "runtime_ms": 0.011027000027752365,
+      "feasible": true
+    },
+    {
+      "n": 1,
+      "jobs": 12,
+      "method": "exact",
+      "objective": 41.2,
+      "runtime_ms": 39.12737099994956,
+      "feasible": true
+    },
+    {
+      "n": 1,
+      "jobs": 12,
+      "method": "exhaustive",
+      "objective": 41.2,
+      "runtime_ms": 0.007150000101319165,
+      "feasible": true
+    },
+    {
+      "n": 12,
+      "jobs": 40,
+      "method": "greedy",
+      "objective": 86.6,
+      "runtime_ms": 0.13441999999486143,
+      "feasible": true
+    },
+    {
+      "n": 12,
+      "jobs": 40,
+      "method": "exact",
+      "objective": 86.6,
+      "runtime_ms": 2.0263369999611314,
+      "feasible": true
+    },
+    {
+      "n": 12,
+      "jobs": 40,
+      "method": "exhaustive",
+      "objective": 86.6,
+      "runtime_ms": 4.924636000168903,
+      "feasible": true
+    },
+    {
+      "n": 13,
+      "jobs": 114,
+      "method": "greedy",
+      "objective": 107.0,
+      "runtime_ms": 0.16378400005123694,
+      "feasible": true
+    },
+    {
+      "n": 13,
+      "jobs": 114,
+      "method": "exact",
+      "objective": 127.0,
+      "runtime_ms": 1.5543709998837585,
+      "feasible": true
+    },
+    {
+      "n": 13,
+      "jobs": 114,
+      "method": "exhaustive",
+      "objective": 127.0,
+      "runtime_ms": 9.565517000055479,
+      "feasible": true
+    }
+  ],
+  "offline_commands": {
+    "trials": 6,
+    "tool_accuracy": 1.0,
+    "argument_accuracy": 1.0,
+    "valid_fraction": 1.0
+  },
+  "market": {
+    "before": [
+      "CL-010",
+      "CL-046",
+      "CL-118",
+      "CL-082"
+    ],
+    "after": [
+      "CL-901",
+      "CL-046",
+      "CL-118",
+      "CL-082"
+    ],
+    "expired": "CL-010",
+    "events": [
+      {
+        "status": "added",
+        "id": "CL-901",
+        "embedded": true
+      },
+      {
+        "status": "duplicate",
+        "id": "CL-901",
+        "embedded": false
+      },
+      {
+        "status": "updated",
+        "id": "CL-901",
+        "embedded": false
+      },
+      {
+        "status": "updated",
+        "id": "CL-901",
+        "embedded": true
+      },
+      {
+        "status": "updated",
+        "id": "CL-010",
+        "embedded": false
+      }
+    ],
+    "expired_absent": true
+  },
+  "live_llm": "Unmeasured; run evaluation.live with a local model."
+}

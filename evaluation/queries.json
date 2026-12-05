@@ -1,0 +1,78 @@
+[
+  [
+    "investigate airflow around a wing",
+    [
+      2
+    ]
+  ],
+  [
+    "numerically integrate a differential equation",
+    [
+      9
+    ]
+  ],
+  [
+    "backend web services",
+    [
+      5,
+      11
+    ]
+  ],
+  [
+    "optimise production scheduling and allocation",
+    [
+      4
+    ]
+  ],
+  [
+    "compare structural stress and deformation",
+    [
+      1,
+      10
+    ]
+  ],
+  [
+    "dashboards for business reporting",
+    [
+      3
+    ]
+  ],
+  [
+    "predict faults in industrial equipment",
+    [
+      6
+    ]
+  ],
+  [
+    "feedback stability for robot motion",
+    [
+      7
+    ]
+  ],
+  [
+    "manufacturing drawings for new mechanisms",
+    [
+      8
+    ]
+  ],
+  [
+    "estimate uncertainty from quality measurements",
+    [
+      12
+    ]
+  ],
+  [
+    "database pipelines for factory telemetry",
+    [
+      11
+    ]
+  ],
+  [
+    "run simulations",
+    [
+      1,
+      2,
+      9
+    ]
+  ]
+]

@@ -1,0 +1,171 @@
+{
+  "Python": {
+    "hours": 16,
+    "cost": 0,
+    "requires": [],
+    "aliases": [
+      "python3",
+      "scripting"
+    ]
+  },
+  "Mathematics": {
+    "hours": 24,
+    "cost": 0,
+    "requires": [],
+    "aliases": [
+      "math",
+      "linear algebra"
+    ]
+  },
+  "Mechanics": {
+    "hours": 20,
+    "cost": 0,
+    "requires": [],
+    "aliases": [
+      "solid mechanics",
+      "statics"
+    ]
+  },
+  "SQL": {
+    "hours": 12,
+    "cost": 0,
+    "requires": [],
+    "aliases": [
+      "postgresql",
+      "database queries"
+    ]
+  },
+  "Statistics": {
+    "hours": 16,
+    "cost": 200,
+    "requires": [
+      "Mathematics"
+    ],
+    "aliases": [
+      "statistical inference",
+      "probability"
+    ]
+  },
+  "Pandas": {
+    "hours": 8,
+    "cost": 0,
+    "requires": [
+      "Python"
+    ],
+    "aliases": [
+      "dataframes",
+      "tabular analysis"
+    ]
+  },
+  "Optimisation": {
+    "hours": 18,
+    "cost": 400,
+    "requires": [
+      "Mathematics",
+      "Python"
+    ],
+    "aliases": [
+      "optimization",
+      "operations research",
+      "linear programming"
+    ]
+  },
+  "CAD": {
+    "hours": 20,
+    "cost": 300,
+    "requires": [],
+    "aliases": [
+      "solidworks",
+      "computer aided design"
+    ]
+  },
+  "FEA": {
+    "hours": 24,
+    "cost": 600,
+    "requires": [
+      "Mechanics",
+      "CAD"
+    ],
+    "aliases": [
+      "finite element",
+      "structural simulation"
+    ]
+  },
+  "Fluid mechanics": {
+    "hours": 18,
+    "cost": 0,
+    "requires": [
+      "Mechanics"
+    ],
+    "aliases": [
+      "fluid dynamics",
+      "hydrodynamics"
+    ]
+  },
+  "CFD": {
+    "hours": 24,
+    "cost": 700,
+    "requires": [
+      "Fluid mechanics"
+    ],
+    "aliases": [
+      "computational fluid dynamics",
+      "flow simulation"
+    ]
+  },
+  "Machine learning": {
+    "hours": 24,
+    "cost": 500,
+    "requires": [
+      "Statistics",
+      "Python"
+    ],
+    "aliases": [
+      "predictive modelling",
+      "supervised learning"
+    ]
+  },
+  "FastAPI": {
+    "hours": 12,
+    "cost": 0,
+    "requires": [
+      "Python"
+    ],
+    "aliases": [
+      "rest api",
+      "web services"
+    ]
+  },
+  "Docker": {
+    "hours": 10,
+    "cost": 0,
+    "requires": [],
+    "aliases": [
+      "containers",
+      "containerisation"
+    ]
+  },
+  "Control systems": {
+    "hours": 20,
+    "cost": 300,
+    "requires": [
+      "Mathematics"
+    ],
+    "aliases": [
+      "feedback control",
+      "pid"
+    ]
+  },
+  "Numerical methods": {
+    "hours": 16,
+    "cost": 200,
+    "requires": [
+      "Mathematics",
+      "Python"
+    ],
+    "aliases": [
+      "numerical analysis",
+      "differential equations"
+    ]
+  }
+}
